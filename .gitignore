@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+*.pyc
+
+# Ignore personal configuration
+config/profile.yaml
+
+# Ignore sensitive browser data securely
+data/
+linkedin_state.json

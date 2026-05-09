@@ -1,0 +1,21 @@
+personal_info:
+  first_name: "John"
+  last_name: "Doe"
+  email: "john.doe@example.com"
+  phone: "1234567890"
+
+job_preferences:
+  titles:
+    - "IOT Developer"
+    - "Software Engineer"
+  locations:
+    - "Remote"
+    - "San Francisco, CA"
+
+resume_path: "/path/to/your/resume.pdf"
+
+common_questions:
+  require_sponsorship: "No"
+  authorized_to_work: "Yes"
+  veteran_status: "I am not a protected veteran"
+  disability_status: "No, I don't have a disability"
